@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="qzazGJ6nrRLlBDj0EoIp">
+    <mxGraphModel dx="1414" dy="743" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fNU_55O27gF3sXReEIoj-3" edge="1" parent="1" source="fNU_55O27gF3sXReEIoj-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="fNU_55O27gF3sXReEIoj-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fNU_55O27gF3sXReEIoj-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="Inicio" vertex="1">
+          <mxGeometry height="80" width="80" x="360" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="fNU_55O27gF3sXReEIoj-5" edge="1" parent="1" source="fNU_55O27gF3sXReEIoj-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="fNU_55O27gF3sXReEIoj-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fNU_55O27gF3sXReEIoj-2" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#dae8fc;strokeColor=#004C99;" value="&lt;span style=&quot;color: rgb(26, 26, 26);&quot;&gt;Solicitar entrada: Por favor, ingrese una palabra.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="150" x="325" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="fNU_55O27gF3sXReEIoj-7" edge="1" parent="1" source="fNU_55O27gF3sXReEIoj-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="fNU_55O27gF3sXReEIoj-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fNU_55O27gF3sXReEIoj-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#3333FF;" value="&lt;span style=&quot;color: rgb(26, 26, 26);&quot;&gt;Definir la variable cantidad_letras ↤ len(palabra)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70" width="150" x="325" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="fNU_55O27gF3sXReEIoj-10" edge="1" parent="1" source="fNU_55O27gF3sXReEIoj-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="fNU_55O27gF3sXReEIoj-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fNU_55O27gF3sXReEIoj-6" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#dae8fc;strokeColor=#004C99;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(26, 26, 26), rgb(215, 215, 215));&quot;&gt;Mostrar mensaje: &quot;La palabra ingresada tiene &quot; + cantidad_letras + &quot;letras.&quot;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="100" width="150" x="325" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="fNU_55O27gF3sXReEIoj-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Fin" vertex="1">
+          <mxGeometry height="80" width="80" x="360" y="680" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
